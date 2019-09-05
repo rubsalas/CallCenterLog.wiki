@@ -52,3 +52,14 @@ Al ser un hecho _input_, se utilizará como comparación para revisar las entrad
 
 # Reglas
 
+### read_atomics(Input):
+
+- descripción: Recibe el conjunto de caracteres ingresados por el usuario y pasa por tres funciones/reglas auxiliares:
+
+ * read_lc_string(String): Recibe el conjunto de caracteres del usuario.
+ * clean_string(String,Cleanstring): Elimina caracteres especiales y pasa todo a minúsculas.
+ * extract_atomics(Cleanstring,ListOfAtomics): Genera una lista con cada palabra/determinante.
+
+### oracion(Input,[]):
+
+- descripción:
