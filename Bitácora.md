@@ -1,7 +1,46 @@
-## Trabajo en equipo
+# Trabajo en equipo
 
-Viernes 23 de agosto: [Reunión de planificación]
+* Viernes 23 de agosto: [Reunión de planificación]
+  * Definimos historias de usuario y dividimos el programa por Features.
+  * Vamos a leer los capítulos de Prolog y quedamos de reunirnos mañana para dividir las features en tareas.
 
-* Definimos historias de usuario y dividimos el programa por Features.
-* Vamos a leer los capítulos de Prolog y quedamos de reunirnos mañana para dividir las features en tareas.
+# Fabián Crawford
 
+* _fecha_
+  * _activdad_
+
+# Rubén Salas
+
+- Sábado 24/08
+  - Reunión grupal por Discord.
+  - Se definen historias de usuario, features y tareas.
+  - Se asignan iteraciones con sus propios deadlines.
+
+- Domingo 25/08
+  - Se inicia con el diseño de la base de datos.
+  - Se compila información de productos y sevicios que se estarán utilizando.
+  - Se generan los problemas, sus causas y soluciones en una hoja de Excel. Luego serán ingresados en código.
+
+- Martes 27/08
+  - Se investiga y se hace lectura acerca de Prolog.
+  - Se investiga sobre chatbots y su implementación en el pasado.
+
+- Miércoles 28/08
+  - Se tiene una propuesta definida del diseño de la base de datos.
+  - Se inicia el ingreso de las listas de entradas posibles en el archivo de Prolog. Poseen un formato definido.
+  - Se genera el primmer commit en GitHub del archivo .pl.
+
+- Sábado 31/08
+  - Reunión grupal presencial.
+  - Se terminan de especificar los problemas, las causas, las soluciones y las referencias de cada dispositivo.
+  - Se cambia la sintaxis de algunos para concordar con los sintagmas definidos por leer en prolog.
+  - Se terminan de ingresar a Prolog los problemas, las causas, las soluciones y las referencias de cada dispositivo.
+  - Se genera una base de datos de todos los determinantes posibles para el sintagma nominal y el uso de BNFs.
+  - Se genera una base de datos de los sustantivos que existen por los problemas, las causas, las soluciones y las referencias de cada dispositivo para el sintagma nominal y el uso de BNFs.
+
+- Martes 03/09
+  - Reunión grupal por Discord.
+  - Se genera una base de datos con todos los verbos existentes en el programa y en los archivos creados.
+
+- Miercoles 04/09
+  - Inicio de la creación de las paginas de la documentación técnica en Github.
