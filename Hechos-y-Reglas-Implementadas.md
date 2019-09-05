@@ -62,4 +62,7 @@ Al ser un hecho _input_, se utilizará como comparación para revisar las entrad
 
 ### oracion(Input,[]):
 
-- descripción:
+- descripción: BNF implementada mediante listas diferenciadas utilizada para validar una oración que sigue la siguiente estructura:
+
+[Sintagma nominal] + [sintagma verbal]
+
