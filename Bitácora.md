@@ -42,5 +42,8 @@
   - Reunión grupal por Discord.
   - Se genera una base de datos con todos los verbos existentes en el programa y en los archivos creados.
 
-- Miercoles 04/09
-  - Inicio de la creación de las paginas de la documentación técnica en Github.
+- Miercoles/09
+  - Reunión grupal presencial.
+  - Redefinición de objetivos para últimos días antes de la entrega.
+  - Se cambian nombres de ciertos hechos en Prolog.
+  - Se comienza a redactar la documentación técnica en GitHub.
