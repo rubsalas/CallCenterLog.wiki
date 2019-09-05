@@ -10,6 +10,6 @@
 
 - Yo como usuario quiero un programa con el que pueda expresar mis consultas o averías de manera natural, utilizando el lenguaje español para que sea accesible a un usuario promedio.
 
-# Plan de Iteraciones
+# Plan de Iteraciones (por Estudiante)
 
 ![plandeIteraciones](https://github.com/rubsalas/CallCenterLog/blob/master/PlandeIteraciones.png)
