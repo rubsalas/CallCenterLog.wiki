@@ -53,3 +53,6 @@
   - Se usaran dos archivos, uno con la base de datos y otro con la lógica de manejo de BNF's.
   - Se generaliza un poco más como Fabian estaba verificando los primeros BNF's.
   - Se continua con la documentación técnica en GitHub.
+  - Reunión grupal presencial despues de clases.
+  - Se redefine el flujo de la mayoría de casos que el programa puede llegar a recorrer.
+  - Se redefinen ciertos BNF's y nuevos por agregar.
