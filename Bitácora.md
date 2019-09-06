@@ -42,8 +42,14 @@
   - Reunión grupal por Discord.
   - Se genera una base de datos con todos los verbos existentes en el programa y en los archivos creados.
 
-- Miercoles/09
+- Miercoles 04/09
   - Reunión grupal presencial.
   - Redefinición de objetivos para últimos días antes de la entrega.
   - Se cambian nombres de ciertos hechos en Prolog.
   - Se comienza a redactar la documentación técnica en GitHub.
+
+- Jueves 05/09
+  - Se crean reglas para verificar si partes de los BNF's se encuentran en la base de datos.
+  - Se usaran dos archivos, uno con la base de datos y otro con la lógica de manejo de BNF's.
+  - Se generaliza un poco más como Fabian estaba verificando los primeros BNF's.
+  - Se continua con la documentación técnica en GitHub.
