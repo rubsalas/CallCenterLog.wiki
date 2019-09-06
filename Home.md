@@ -12,6 +12,6 @@ Fabián Crawford Barquero - 2013052995
 
 Rubén Salas Ramírez - 2017164846
 
-Septiembre 05, 2019
+Septiembre 07, 2019
 
 Cartago, Costa Rica
