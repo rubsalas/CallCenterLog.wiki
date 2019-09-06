@@ -39,7 +39,7 @@ Al ser un hecho _input_, se utilizará como comparación para revisar las entrad
 
 ### output([ [causa, _producto_ ] , _lista-de-listas_ ]).
 
-- descripción
+Al ser un hecho _output_, se utilizará para obtener una respuesta a las entradas del usuario. Las causas están divididas en hechos por producto, por lo tanto, existe un hecho de causas por producto.
 
 ### output([ [solucion, _producto_ ] , _lista-de-listas_ ]).
 
