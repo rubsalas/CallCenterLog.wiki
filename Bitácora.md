@@ -56,3 +56,6 @@
   - Reunión grupal presencial despues de clases.
   - Se redefine el flujo de la mayoría de casos que el programa puede llegar a recorrer.
   - Se redefinen ciertos BNF's y nuevos por agregar.
+  - Ciertos problemas son redactados de diferente forma para cumplir con las BNF's.
+  - Se estudian nuevamente casos para definir las BNF's
+  - Se definen estos nuevos casos en el archivo de lógica.
