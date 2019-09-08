@@ -20,32 +20,31 @@ El verbo es la parte de la oración o categoría léxica que expresa acción, mo
 
 ### afirmaciones(_lista_).
 
-Las afirmaciones serán utilizadas para recibir respuestas del usuario más directas y así revisarlas,
+Las afirmaciones serán utilizadas por el usuario para responder a preguntas que CallCenterLog le haga.
 
 ### negaciones(_lista_).
 
-Las negaciones serán utilizadas 
+Las negaciones serán utilizadas por el usuario para responder a preguntas que CallCenterLog le haga.
 
 ### incios(_lista__).
 
-Un inicio
+Las palabras de inicio son saludos o oraciones de conversación.
 
 ### finales(_lista_)
 
-Un final
+Una palabra final inicará a CallCenterLog que sus funcionalidades han terminado.
 
-### interrogativos
+### interrogativos(_lista_)
 
-Un interrogativo es un determinantes utilizado para determinar si la oracion sera una pelicula o no
+Un interrogativo es un determinantes utilizado para determinar si la oracion sera una pregunta o no
 
 ### referencia(_lista_).
 
-Las referencias son palabras clave que pueden llevar a retornar las referencias digitales al usuario
+Las referencias son palabras clave que llevarán a retornar las referencias existentes del problema al usuario
 
 ### producto(_lista_).
 
 Al ser un hecho _input_, se utilizará como comparación para revisar las entradas del ususario. Las palabras clave de los productos son sustantivos con el nombre propio de los productos que CallCenterLog podrá dar soporte de sus propios problemas, causas, soluciones y referencias, mientras el usuario los mencione.
-
 
 
 
@@ -59,17 +58,9 @@ Al ser un hecho _input_, se utilizará como comparación para revisar las entrad
 
 Al ser un hecho _input_, se utilizará como comparación para revisar las entradas del ususario. Los problemas están divididos en hechos por producto, por lo tanto, existe un hecho de problemas por producto. Cada hecho contiene un lista de diferentes problemas que CallCenterLog podrá recibir del usuario el deseo de recibir soporte acerca de estos. En base a estos problemas se generaran causas de que estos hayan ocurrido, soluciones y referencias para extender el conocimiento acerca de ellos.
 
-### output([ [causa, _producto_ ] , _lista-de-listas_ ]).
-
-Al ser un hecho _output_, se utilizará para obtener una respuesta a las entradas del usuario. Las causas están divididas en hechos por producto, por lo tanto, existe un hecho de causas por producto.
-
-### output([ [solucion, _producto_ ] , _lista-de-listas_ ]).
-
-- descripción
-
 ### output([ [referencia, _producto_ ] , _lista-de-listas_ ]).
 
-- descripción
+- Las referencias serán un output que solo podrán mostrarse cuando el usuario lo pida explicitamente.
 
 
 # Reglas
