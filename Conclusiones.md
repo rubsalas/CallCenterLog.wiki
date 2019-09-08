@@ -1,1 +1,1 @@
-- 
+- El lenguaje de programación Prolog y el paradigma de programación lógico tienen un nivel de complejidad mayor a otros paradigmas.
