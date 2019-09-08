@@ -16,15 +16,15 @@ El verbo es la parte de la oración o categoría léxica que expresa acción, mo
 
 ### adjetivos(_lista_).
 
- Un adjetivo
+ Un adjetivo dice como está el sujeto, lo describe. Se utilizará para describir el problema, y hasta refe.
 
 ### afirmaciones(_lista_).
 
-Una afirmacion
+Las afirmaciones serán utilizadas para recibir respuestas del usuario más directas y así revisarlas,
 
 ### negaciones(_lista_).
 
-Una negacion
+Las negaciones serán utilizadas 
 
 ### incios(_lista__).
 
@@ -34,14 +34,13 @@ Un inicio
 
 Un final
 
-### imterrogativos
+### interrogativos
 
-Un interrogativo
+Un interrogativo es un determinantes utilizado para determinar si la oracion sera una pelicula o no
 
 ### referencia(_lista_).
 
-Una referencia
-
+Las referencias son palabras clave que pueden llevar a retornar las referencias digitales al usuario
 
 ### producto(_lista_).
 
