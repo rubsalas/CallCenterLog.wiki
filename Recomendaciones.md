@@ -1,1 +1,1 @@
-- 
+- El uso de listas para guardar las bases de datos de BNF's facilita el recorrido y puede hacer más eficiente el programa. Si se hacen muchos hechos, Prolog deberá recorrer una gran cantidad de estos para encontrar la respuesta, inclusive cuando muchos de estos no tengan nada que ver.
