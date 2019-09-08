@@ -16,7 +16,7 @@ El verbo es la parte de la oración o categoría léxica que expresa acción, mo
 
 ### adjetivos(_lista_).
 
- -
+ Un adjetivo
 
 ### afirmaciones(_lista_).
 
