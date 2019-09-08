@@ -26,17 +26,17 @@ Las afirmaciones serán utilizadas por el usuario para responder a preguntas que
 
 Las negaciones serán utilizadas por el usuario para responder a preguntas que CallCenterLog le haga.
 
-### incios(_lista__).
+### inicios(_lista__).
 
 Las palabras de inicio son saludos o oraciones de conversación.
 
 ### finales(_lista_)
 
-Una palabra final inicará a CallCenterLog que sus funcionalidades han terminado.
+Una palabra final iniciará a CallCenterLog que sus funcionalidades han terminado.
 
 ### interrogativos(_lista_)
 
-Un interrogativo es un determinantes utilizado para determinar si la oracion sera una pregunta o no
+Un interrogativo es un determinantes utilizado para determinar si la oración será una pregunta o no
 
 ### referencia(_lista_).
 
@@ -44,7 +44,7 @@ Las referencias son palabras clave que llevarán a retornar las referencias exis
 
 ### producto(_lista_).
 
-Al ser un hecho _input_, se utilizará como comparación para revisar las entradas del ususario. Las palabras clave de los productos son sustantivos con el nombre propio de los productos que CallCenterLog podrá dar soporte de sus propios problemas, causas, soluciones y referencias, mientras el usuario los mencione.
+Al ser un hecho _input_, se utilizará como comparación para revisar las entradas del usuario. Las palabras clave de los productos son sustantivos con el nombre propio de los productos que CallCenterLog podrá dar soporte de sus propios problemas, causas, soluciones y referencias, mientras el usuario los mencione.
 
 
 
@@ -52,11 +52,11 @@ Al ser un hecho _input_, se utilizará como comparación para revisar las entrad
 
 ### input([ [pregunta,interrogativo] , _lista_ ]).
 
-Al ser un hecho _input_, se utilizará como comparación para revisar las entradas del ususario. Las palabras clave de interrogación son determinantes que van al inicio de una oración para hacer una pregunta. CallCenterLog se dará cuanta así que el usuario está haciendo una consulta.
+Al ser un hecho _imput_, se utilizará como comparación para revisar las entradas del usuario. Las palabras clave de interrogación son determinantes que van al inicio de una oración para hacer una pregunta. CallCenterLog se dará cuenta así que el usuario está haciendo una consulta.
 
 ### input([ [problema, _producto_ ] , _lista_ ]).
 
-Al ser un hecho _input_, se utilizará como comparación para revisar las entradas del ususario. Los problemas están divididos en hechos por producto, por lo tanto, existe un hecho de problemas por producto. Cada hecho contiene un lista de diferentes problemas que CallCenterLog podrá recibir del usuario el deseo de recibir soporte acerca de estos. En base a estos problemas se generaran causas de que estos hayan ocurrido, soluciones y referencias para extender el conocimiento acerca de ellos.
+Al ser un hecho _input_, se utilizará como comparación para revisar las entradas del usuario. Los problemas están divididos en hechos por producto, por lo tanto, existe un hecho de problemas por producto. Cada hecho contiene un lista de diferentes problemas que CallCenterLog podrá recibir del usuario el deseo de recibir soporte acerca de estos. En base a estos problemas se generaran causas de que estos hayan ocurrido, soluciones y referencias para extender el conocimiento acerca de ellos.
 
 ### output([ [referencia, _producto_ ] , _lista-de-listas_ ]).
 
@@ -73,9 +73,8 @@ Al ser un hecho _input_, se utilizará como comparación para revisar las entrad
  * clean_string(String,Cleanstring): Elimina caracteres especiales y pasa todo a minúsculas.
  * extract_atomics(Cleanstring,ListOfAtomics): Genera una lista con cada palabra/determinante.
 
-### oracion(Input,[]):
+### oración(Input,[]):
 
 - descripción: BNF implementada mediante listas diferenciadas utilizada para validar una oración que sigue la siguiente estructura:
 
 [Sintagma nominal] + [sintagma verbal]
-
