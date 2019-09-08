@@ -10,21 +10,13 @@ Un determinante es la palabra que acompaña al sustantivo para señalar al objet
 
 Un sustantivo es una palabra que se usa para nombrar a los objetos, a las personas, a los países, etc. Utilizado para la verificación del input del usuario con BNF´s y para la construcción de oraciones. Este hecho posee una lista extensa de  todos los sustantivos que forman las posibles interacciones entre el usuario y CallCenterLog para que la verificación de BNF´s sea lo más fluida posible.
 
-### producto(_lista_).
-
-Al ser un hecho _input_, se utilizará como comparación para revisar las entradas del ususario. Las palabras clave de los productos son sustantivos con el nombre propio de los productos que CallCenterLog podrá dar soporte de sus propios problemas, causas, soluciones y referencias, mientras el usuario los mencione.
-
-### referencia(_lista_).
-
-Una referencia
-
-### verbos( _lista_ ).
+### verbo(_lista_)
 
 El verbo es la parte de la oración o categoría léxica que expresa acción, movimiento, existencia, consecución, condición o estado del sujeto. Utilizado para la verificación del input del usuario con BNF´s y para la construcción de oraciones. Este hecho posee una lista extensa de todos los verbos que forman las posibles interacciones entre el usuario y CallCenterLog para que la verificación de BNF´s sea lo más fluida posible. Estos ayudarán al programa a verificar las entradas del usuario y llegar más rápido a sus conclusiones.
 
 ### adjetivos(_lista_).
 
-Un adjetivo
+ -
 
 ### afirmaciones(_lista_).
 
@@ -34,13 +26,27 @@ Una afirmacion
 
 Una negacion
 
-### inicios().
+### incios(_lista__).
 
-Al ser un hecho _input_, se utilizará como comparación para revisar las entradas del ususario. Las palabras clave de inicio son saludos con que el usuario podría comunicarse por primera vez en CallCenterLog para iniciar una consulta.
+Un inicio
 
-### finales().
+### finales(_lista_)
 
-Al ser un hecho _input_, se utilizará como comparación para revisar las entradas del ususario. Las palabras clave de finalizado son despedidas con las cuales el usuario podría comunicarle a CallCenterLog que su consulta ha terminado. El programa también sabría que debe despedirse y terminar esta consulta.
+Un final
+
+### imterrogativos
+
+Un interrogativo
+
+### referencia(_lista_).
+
+Una referencia
+
+
+### producto(_lista_).
+
+Al ser un hecho _input_, se utilizará como comparación para revisar las entradas del ususario. Las palabras clave de los productos son sustantivos con el nombre propio de los productos que CallCenterLog podrá dar soporte de sus propios problemas, causas, soluciones y referencias, mientras el usuario los mencione.
+
 
 
 
