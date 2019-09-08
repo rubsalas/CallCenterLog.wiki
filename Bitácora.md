@@ -59,3 +59,8 @@
   - Ciertos problemas son redactados de diferente forma para cumplir con las BNF's.
   - Se estudian nuevamente casos para definir las BNF's
   - Se definen estos nuevos casos en el archivo de lógica.
+
+- Sábado 07/09
+  - Última reunión grupal
+  - Se termian de afinar detalles con las BNF's y el ingreso de texto del usuario.
+  - Se define un nuevo formato para ciertas bases de datos.
