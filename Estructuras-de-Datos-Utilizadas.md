@@ -6,25 +6,25 @@ Para el reconocimiento de las partes de las BNF´s se utilizan unas bases de dat
 
 `determinantes([determinante1,determinante2,...,determinanteN]).`
 
-`sujetos([sujeto1,sujeto2,...,sujeto3]).`
+`sujetos([sujeto1,sujeto2,...,sujetoN]).`
 
 `verbos([verbo1,verbo2,...,verboN]).`
 
-`adjetivos([]).`
+`adjetivos([adjetivo1,adjetivo2,...adjetivoN]).`
 
-`afirmaciones([]).`
+`afirmaciones([afirmacion1,afirmacion2,...,afirmacionN]).`
 
-`negaciones([]).`
+`negaciones([negacion1,negacion2,...,negacionN]).`
 
-`inicios([]).`
+`inicios([inicio1,inicio2,...,inicioN]).`
 
-`finales([]).`
+`finales([fin1,fin2,...,finN]).`
 
-`interrogativos([]).`
+`interrogativos([interrogativo1,interrogativo2,...,interrogativoN]).`
 
-`referencia([]).`
+`referencia([referencia1,referencia2,...,referenciaN]).`
 
-`producto([]).`
+`producto([producto1,producto2,...,productoN]).`
 
 
 # Listas de Listas:
